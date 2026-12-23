@@ -1,0 +1,74 @@
+{
+  "name": "Idle Hands Studio",
+  "reserve": 20,
+  "team": {
+    "vista": {
+      "job": "Creative director",
+      "line": "Guards the vision, and brings you options when a choice matters."
+    },
+    "root": {
+      "job": "Technical director",
+      "line": "Draws how the parts fit together and settles technical disagreements."
+    },
+    "slate": {
+      "job": "Producer",
+      "line": "Watches every AI allowance, matches spare capacity to work, and asks you before anyone starts."
+    },
+    "gantt": {
+      "job": "Project manager",
+      "line": "Turns decisions into tasks, keeps Jira honest and runs the meetings."
+    },
+    "rune": {
+      "job": "Lead designer",
+      "line": "Decides how a thing should work before anyone builds it."
+    },
+    "scout": {
+      "job": "Researcher",
+      "line": "Compares options, checks sources and brings back a pick."
+    },
+    "hue": {
+      "job": "Art director",
+      "line": "Keeps everything looking like it came from one studio."
+    },
+    "pixel": {
+      "job": "Interface artist",
+      "line": "Screens, icons and every button you tap."
+    },
+    "tempo": {
+      "job": "Audio lead",
+      "line": "Themes, jingles and the sound a menu makes."
+    },
+    "quill": {
+      "job": "Lead writer",
+      "line": "Story, dialogue, guides and the words on the screen."
+    },
+    "byte": {
+      "job": "Lead programmer",
+      "line": "Builds the hard parts and reads everyone else’s code."
+    },
+    "loop": {
+      "job": "Programmer",
+      "line": "Features, fixes and pull requests."
+    },
+    "volt": {
+      "job": "Firmware programmer",
+      "line": "Anything that talks to a circuit board, sensor or motor."
+    },
+    "glitch": {
+      "job": "QA lead",
+      "line": "Nothing reaches you until it survives this desk."
+    },
+    "patch": {
+      "job": "Tester",
+      "line": "Breaks things on purpose so nobody else has to."
+    },
+    "bolt": {
+      "job": "Workshop lead",
+      "line": "Cut lists, print settings and parts for physical builds. You do the hands-on bit."
+    },
+    "you": {
+      "job": "Studio head",
+      "line": "You choose the direction. Nothing starts and nothing merges until you say so."
+    }
+  }
+}
