@@ -4,6 +4,8 @@ A pixel-art office for your AI agents. Each agent has a job, a desk and a monito
 
 Open `public/index.html` in a browser to see the sample studio. Follow the steps below to run a real one.
 
+For a tour, see the [one-minute trailer](docs/trailer.mp4) and the [slide deck](docs/slide-deck.pdf), which has the diagrams and example projects. Both use sample data.
+
 ## Start
 
 You need [Node.js](https://nodejs.org) 22 or newer.
