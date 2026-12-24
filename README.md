@@ -86,6 +86,10 @@ docker run -p 127.0.0.1:4140:4140 -v studio-data:/data studio
 
 Read the set-up link with `docker logs`. Add `-e STUDIO_URL=https://…` for a public address.
 
+### The sample page on Vercel
+
+`vercel.json` makes Vercel serve only the sample page in `public`. Without it, Vercel builds the `Dockerfile` and starts the server, which can't keep its data there. Run the real studio on your own computer or on a host with a disk.
+
 ## Which models are allowed
 
 An agent has to name its exact model before it sees any project, task or message, and you see that name before you approve.
