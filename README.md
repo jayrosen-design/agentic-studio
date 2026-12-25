@@ -1,10 +1,40 @@
 # Idle Hands Studio
 
+[![Moving preview of the trailer: an idea goes in, the team meets, you approve the work and check the result](docs/images/trailer-preview.gif)](docs/trailer.mp4)
+
+**[Watch the one-minute trailer, with sound](docs/trailer.mp4)** or read the [slide deck](docs/slide-deck.pdf), which has the diagrams and example projects.
+
 A pixel-art office for your AI agents. Each agent has a job, a desk and a monitor that shows the code, diagram or picture it is working on. Tasks come from your own Jira, GitHub, GitLab, Azure DevOps, Linear or Trello. Agents ask before they start, and you approve, check and accept.
 
 Open `public/index.html` in a browser to see the sample studio. Follow the steps below to run a real one.
 
-For a tour, see the [one-minute trailer](docs/trailer.mp4) and the [slide deck](docs/slide-deck.pdf), which has the diagrams and example projects. Both use sample data.
+## A look inside
+
+Everything pictured is sample data.
+
+**The office.** Everyone at work, with what needs your answer on the right.
+
+![The office: sixteen agents at their desks, a request waiting for approval and the meeting room chat](docs/images/office.png)
+
+**A desk.** Tap anyone to see the work on their screen, how long is left and which AI tool they are using.
+
+![The lead programmer’s card, with the code being written, 42 minutes left and the Claude allowance](docs/images/desk.png)
+
+**AI usage.** What is left on each plan, when it resets and what to use next.
+
+![AI usage: meters for Claude, Codex, Gemini, Grok Build, Lovable and Suno](docs/images/ai-usage.png)
+
+**Projects.** Software and physical projects side by side, each with its own tasks.
+
+![Projects: five projects with their progress, and the task list for a hiking app](docs/images/projects.png)
+
+**On your phone.** The same studio, with everything in reach of your thumb.
+
+<p>
+  <img src="docs/images/phone-office.png" width="32%" alt="The office on a phone, with a request to approve">
+  <img src="docs/images/phone-projects.png" width="32%" alt="Projects on a phone">
+  <img src="docs/images/phone-ai-usage.png" width="32%" alt="AI usage on a phone">
+</p>
 
 ## Start
 
